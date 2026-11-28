@@ -4,7 +4,8 @@ Version: 0.1.0
 Summary: Football match prediction and analytics engine
 Requires-Python: >=3.11
 License-File: LICENSE
-Requires-Dist: requests
-Requires-Dist: python-dotenv
+Requires-Dist: requests>=2.34.2
+Requires-Dist: python-dotenv>=1.2.4
 Requires-Dist: pandas>=3.1.1
+Requires-Dist: pyarrow>=26.0.1
 Dynamic: license-file
