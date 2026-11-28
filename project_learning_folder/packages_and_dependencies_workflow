@@ -1,0 +1,32 @@
+#### Packages & Dependencies workflow 
+
+### Philosophy
+
+pyproject.toml reflects what your project needs to run.
+
+requirements.txt reflects what you've got setup currently. 
+
+## Pyproject.toml
+
+# what's it used for?
+This is where you note dependencies and where possible, specify minimum required version number for your project to work correctly. 
+
+# Layout and syntax
+
+
+# How to call it
+python -m pip install -e .
+
+## requirements.txt
+
+# what's it used for?
+This automatically is written to using the below command, and is created even if it doesn't already exist. 
+
+This stores all the packages and sub-dependencies you've downloaded and insalled into your .venv
+
+# Layout and syntax
+package==version
+
+# How to call it
+python -m pip freeze > requirements.txt
+

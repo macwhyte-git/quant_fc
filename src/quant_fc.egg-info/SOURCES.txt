@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+src/data/api/test_connection.py
+src/quant_fc.egg-info/PKG-INFO
+src/quant_fc.egg-info/SOURCES.txt
+src/quant_fc.egg-info/dependency_links.txt
+src/quant_fc.egg-info/requires.txt
+src/quant_fc.egg-info/top_level.txt
