@@ -5,7 +5,7 @@
 !.env.example
 
 # Data directories
-data/
+/data/
 datasets/
 
 # Python environments
