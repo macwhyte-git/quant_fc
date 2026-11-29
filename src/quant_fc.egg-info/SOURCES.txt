@@ -9,5 +9,11 @@ src/quant_fc.egg-info/requires.txt
 src/quant_fc.egg-info/top_level.txt
 src/quant_fc/data/__init__.py
 src/quant_fc/data/api/__init__.py
+src/quant_fc/data/api/authentication.py
 src/quant_fc/data/api/client.py
-src/quant_fc/data/api/test_connection.py
+src/quant_fc/data/api/config.py
+src/quant_fc/data/api/tests/__init__.py
+src/quant_fc/data/api/tests/client_test.py
+src/quant_fc/data/api/tests/test_authentication.py
+src/quant_fc/data/api/tests/test_config.py
+src/quant_fc/data/api/tests/test_connection.py
