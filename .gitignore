@@ -38,3 +38,6 @@ models/
 # OS files
 .DS_Store
 Thumbs.db
+
+#pip install -e .
+quant_fc.egg-info/
