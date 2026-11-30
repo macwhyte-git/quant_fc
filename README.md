@@ -46,4 +46,3 @@ I would separate this into five stages.
    
    Check match counts, missing scores, duplicate fixtures, dates and team identities.
 
-   
