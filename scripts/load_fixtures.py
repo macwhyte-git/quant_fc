@@ -93,7 +93,9 @@ insert_sql = f"""
     {", ".join(f"{c} = EXCLUDED.{c}" for c in update_cols)}
 """
 
-conn = psycopg2.connect(DATABASE_URL)
+# conn = psycopg2.connect(DATABASE_URL)
+conn = psycopg2.connect(DATABASE_URL.replace("postgresql+psycopg2://", "postgresql://"))
+
 try:
     with conn, conn.cursor() as cur:
         cur.execute(CREATE_TABLE_SQL)
