@@ -39,5 +39,8 @@ models/
 .DS_Store
 Thumbs.db
 
-#pip install -e .
+# pip install -e .
 quant_fc.egg-info/
+
+# Scratch Tests
+/scratch/
