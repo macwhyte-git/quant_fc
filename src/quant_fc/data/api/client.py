@@ -211,6 +211,31 @@ class APIFootballClient:
                 "API returned an invalid JSON response."
             ) from error
 
+    def __enter__(self):
+        # WHAT: Runs when a "with" block starts, and hands back the client.
+        # HOW:  Python calls this automatically at the top of
+        #       "with APIFootballClient() as client:". Whatever it returns
+        #       is what "client" becomes, so we return the object itself.
+        # WHY:  This is the half of the context manager protocol that
+        #       makes the "with ... as client" line work.
+        # USES: Python's built-in context manager protocol (no dependency).
+        return self
+
+    def __exit__(self, exc_type, exc_value, traceback):
+        # WHAT: Runs when the "with" block ends, and closes the client.
+        # HOW:  Python calls this automatically when the block finishes,
+        #       whether it finished normally or crashed. The three
+        #       arguments describe the error if there was one (all None if
+        #       not). We don't need them, but Python always passes them, so
+        #       they have to be listed.
+        # WHY:  Guarantees close() runs, so the session is always released.
+        #       It replaces the try/finally we currently write in every
+        #       script. Returning nothing (None) means any error is not
+        #       swallowed: it still reaches you, just after the cleanup.
+        # USES: Python's built-in context manager protocol; calls our own
+        #       close() method, which uses requests' Session.close().
+        self.close()
+
     def close(self):
         # WHAT: Shut down the session and release its connection.
         # HOW:  Calls session.close(), which closes the open connections.
